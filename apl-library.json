@@ -1,20 +1,20 @@
 {
-  "name": "problog",
-  "package": "problog",
-  "version": "1.0.0",
-  "title": "مكتبة problog — مكتبة problog للغة APL للغة APL",
-  "description": "مكتبة problog للغة APL. كلمات عربية للغة APL تلف حزمة problog.",
-  "entry": "problog_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "problog"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "problog"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-problog"
+ "name": "problog",
+ "package": "problog",
+ "version": "1.0.0",
+ "title": "مكتبة problog للغة APL",
+ "description": "مكتبة problog للغة APL. كلمات عربية للغة APL تلف حزمة problog.",
+ "entry": "problog_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "problog"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "problog"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-problog"
 }
